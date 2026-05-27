@@ -1,0 +1,1675 @@
+2026-05-19 15:08:50.055 Filtered 431 packages down to 1 candidates for component scanning
+2026-05-19 15:08:50.055 Scanning 1 candidate packages for component manifests using 1 worker threads
+2026-05-19 15:08:50.107 Found 0 component manifests total
+2026-05-19 15:08:50.107 No asset roots to watch
+2026-05-19 15:08:50.107 File watching not started
+2026-05-19 15:08:50.107 Starting new event loop for server
+2026-05-19 15:08:50.108 Starting server...
+2026-05-19 15:08:50.109 Serving static content from C:\Users\LENOVO\anaconda3\Lib\site-packages\streamlit\static
+2026-05-19 15:08:50.110 Port 8501 already in use, trying to use the next one.
+2026-05-19 15:08:50.110 Port 8502 already in use, trying to use the next one.
+2026-05-19 15:08:50.112 Server started on port 8503
+2026-05-19 15:08:50.112 Runtime state: RuntimeState.INITIAL -> RuntimeState.NO_SESSIONS_CONNECTED
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8503
+  Network URL: http://10.16.63.137:8503
+
+2026-05-19 15:08:50.117 Setting up signal handler
+2026-05-19 15:08:50.379 No singleton. Registering one.
+2026-05-19 15:08:50.383 Watcher created for C:\Users\LENOVO\OneDrive\Desktop\python\ML_Project\src\visualization\dashboard.py
+2026-05-19 15:08:50.383 AppSession initialized (id=e05c9af6-9a70-49c7-8df3-c56a7298dfbe)
+2026-05-19 15:08:50.383 Created new session for client 1921542896816. Session ID: e05c9af6-9a70-49c7-8df3-c56a7298dfbe
+2026-05-19 15:08:50.383 Runtime state: RuntimeState.NO_SESSIONS_CONNECTED -> RuntimeState.ONE_OR_MORE_SESSIONS_CONNECTED
+2026-05-19 15:08:50.848 Watcher created for C:\Users\LENOVO\OneDrive\Desktop\python\ML_Project\src\visualization\dashboard.py
+2026-05-19 15:08:50.849 AppSession initialized (id=9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc)
+2026-05-19 15:08:50.849 Created new session for client 1921543399184. Session ID: 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:08:50.849 Runtime state: RuntimeState.ONE_OR_MORE_SESSIONS_CONNECTED -> RuntimeState.ONE_OR_MORE_SESSIONS_CONNECTED
+2026-05-19 15:08:50.857 Received the following back message:
+rerun_script {
+  widget_states {
+  }
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 15:08:50.859 Beginning script thread
+2026-05-19 15:08:50.859 Running script RerunData(widget_states=, context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 15:08:50.859 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:08:50.859 Sessions still active: dict_keys([])
+2026-05-19 15:08:50.860 Files: 0; Sessions with files: 0
+2026-05-19 15:08:55.746 Removing orphaned files...
+2026-05-19 15:08:58.663 Watcher created for C:\Users\LENOVO\OneDrive\Desktop\python\ML_Project\src\visualization\dashboard.py
+2026-05-19 15:08:58.664 AppSession initialized (id=ab2b9738-804b-4326-a2ef-944066c5f65c)
+2026-05-19 15:08:58.664 Created new session for client 1921689522320. Session ID: ab2b9738-804b-4326-a2ef-944066c5f65c
+2026-05-19 15:08:58.664 Runtime state: RuntimeState.ONE_OR_MORE_SESSIONS_CONNECTED -> RuntimeState.ONE_OR_MORE_SESSIONS_CONNECTED
+2026-05-19 15:08:58.672 Received the following back message:
+rerun_script {
+  widget_states {
+  }
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "light"
+  }
+}
+
+2026-05-19 15:08:58.674 Beginning script thread
+2026-05-19 15:08:58.675 Running script RerunData(widget_states=, context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "light"
+)
+2026-05-19 15:08:58.675 Disconnecting files for session with ID ab2b9738-804b-4326-a2ef-944066c5f65c
+2026-05-19 15:08:58.675 Sessions still active: dict_keys([])
+2026-05-19 15:08:58.676 Files: 0; Sessions with files: 0
+2026-05-19 15:08:58.688 Removing orphaned files...
+2026-05-19 15:09:00.468 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "English"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 5
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 15:09:00.470 Beginning script thread
+2026-05-19 15:09:00.470 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "English"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 5
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 15:09:00.470 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:09:00.471 Sessions still active: dict_keys([])
+2026-05-19 15:09:00.471 Files: 0; Sessions with files: 0
+2026-05-19 15:09:00.521 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-05-19 15:09:00.929 Adding media file acb740ff31c56d33cfb24eebdb87e326ba569b8465bed72d3db555bc
+2026-05-19 15:09:00.981 MediaFileHandler: GET acb740ff31c56d33cfb24eebdb87e326ba569b8465bed72d3db555bc.png
+2026-05-19 15:09:00.982 MediaFileHandler: Sending image/png file acb740ff31c56d33cfb24eebdb87e326ba569b8465bed72d3db555bc.png
+2026-05-19 15:09:01.028 Removing orphaned files...
+2026-05-19 15:14:19.008 Shutting down (id=e05c9af6-9a70-49c7-8df3-c56a7298dfbe)
+2026-05-19 15:14:19.009 Disconnecting files for session with ID e05c9af6-9a70-49c7-8df3-c56a7298dfbe
+2026-05-19 15:14:19.009 Sessions still active: dict_keys(['9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc'])
+2026-05-19 15:14:19.009 Files: 1; Sessions with files: 1
+2026-05-19 15:14:19.009 Removing orphaned files...
+2026-05-19 15:44:37.230 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "English"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 0
+    }
+    widgets {
+      id: "$$ID-51eb0040d1e32b67fa0c30cfef886a7b-None"
+      bool_value: false
+    }
+    widgets {
+      id: "$$ID-c596a360858699aac6e9a9d3ce1951f8-None"
+      double_array_value {
+        data: 6.5
+      }
+    }
+    widgets {
+      id: "$$ID-5323d502c07bc8ce0bb1ad29a908122c-None"
+      int_value: 180
+    }
+    widgets {
+      id: "$$ID-fa7efe057d72f4c1b687c2e05aa76f48-None"
+      int_value: 35
+    }
+    widgets {
+      id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+      int_value: 200
+    }
+    widgets {
+      id: "$$ID-65366a36ecd0d53005c148891c28b111-None"
+      string_array_value {
+        data: "Potato"
+        data: "Tomato"
+        data: "Onion"
+        data: "Garlic"
+        data: "Brinjal"
+      }
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 15:44:37.241 Beginning script thread
+2026-05-19 15:44:37.242 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "English"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 0
+}
+widgets {
+  id: "$$ID-51eb0040d1e32b67fa0c30cfef886a7b-None"
+  bool_value: false
+}
+widgets {
+  id: "$$ID-c596a360858699aac6e9a9d3ce1951f8-None"
+  double_array_value {
+    data: 6.5
+  }
+}
+widgets {
+  id: "$$ID-5323d502c07bc8ce0bb1ad29a908122c-None"
+  int_value: 180
+}
+widgets {
+  id: "$$ID-fa7efe057d72f4c1b687c2e05aa76f48-None"
+  int_value: 35
+}
+widgets {
+  id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+  int_value: 200
+}
+widgets {
+  id: "$$ID-65366a36ecd0d53005c148891c28b111-None"
+  string_array_value {
+    data: "Potato"
+    data: "Tomato"
+    data: "Onion"
+    data: "Garlic"
+    data: "Brinjal"
+  }
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 15:44:37.243 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:44:37.245 Sessions still active: dict_keys([])
+2026-05-19 15:44:37.245 Files: 1; Sessions with files: 0
+2026-05-19 15:44:37.528 Removing orphaned files...
+2026-05-19 15:44:37.533 Deleting File: acb740ff31c56d33cfb24eebdb87e326ba569b8465bed72d3db555bc
+2026-05-19 15:44:47.323 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "English"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 1
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 15:44:47.339 Beginning script thread
+2026-05-19 15:44:47.339 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "English"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 1
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 15:44:47.340 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:44:47.340 Sessions still active: dict_keys([])
+2026-05-19 15:44:47.341 Files: 0; Sessions with files: 0
+2026-05-19 15:44:47.453 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-05-19 15:44:47.552 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-05-19 15:44:48.164 Adding media file ca0886ebb99efe077985ac0740d28e54db49f789976b72c3a49bff07
+2026-05-19 15:44:48.184 MediaFileHandler: GET ca0886ebb99efe077985ac0740d28e54db49f789976b72c3a49bff07.png
+2026-05-19 15:44:48.184 MediaFileHandler: Sending image/png file ca0886ebb99efe077985ac0740d28e54db49f789976b72c3a49bff07.png
+2026-05-19 15:44:48.185 MediaFileHandler: GET ca0886ebb99efe077985ac0740d28e54db49f789976b72c3a49bff07.png
+2026-05-19 15:44:48.185 MediaFileHandler: Sending image/png file ca0886ebb99efe077985ac0740d28e54db49f789976b72c3a49bff07.png
+2026-05-19 15:44:48.732 Adding media file 9a88c1b70aa86ae1758dfb0a3087dfcf75ffa59431fa06f2e5e71ca7
+2026-05-19 15:44:48.735 Removing orphaned files...
+2026-05-19 15:44:51.847 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "English"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 2
+    }
+    widgets {
+      id: "$$ID-3d19beeca28f9bcfbb6394381d379b47-None"
+      string_value: "N"
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 15:44:51.851 Beginning script thread
+2026-05-19 15:44:51.852 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "English"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 2
+}
+widgets {
+  id: "$$ID-3d19beeca28f9bcfbb6394381d379b47-None"
+  string_value: "N"
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 15:44:51.853 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:44:51.853 Sessions still active: dict_keys([])
+2026-05-19 15:44:51.853 Files: 2; Sessions with files: 0
+2026-05-19 15:44:51.881 MediaFileHandler: GET 9a88c1b70aa86ae1758dfb0a3087dfcf75ffa59431fa06f2e5e71ca7.png
+2026-05-19 15:44:51.882 MediaFileHandler: Sending image/png file 9a88c1b70aa86ae1758dfb0a3087dfcf75ffa59431fa06f2e5e71ca7.png
+2026-05-19 15:44:51.883 MediaFileHandler: GET 9a88c1b70aa86ae1758dfb0a3087dfcf75ffa59431fa06f2e5e71ca7.png
+2026-05-19 15:44:51.883 MediaFileHandler: Sending image/png file 9a88c1b70aa86ae1758dfb0a3087dfcf75ffa59431fa06f2e5e71ca7.png
+2026-05-19 15:44:51.977 Removing orphaned files...
+2026-05-19 15:44:51.977 Deleting File: ca0886ebb99efe077985ac0740d28e54db49f789976b72c3a49bff07
+2026-05-19 15:44:51.978 Deleting File: 9a88c1b70aa86ae1758dfb0a3087dfcf75ffa59431fa06f2e5e71ca7
+2026-05-19 15:45:00.544 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "English"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 3
+    }
+    widgets {
+      id: "$$ID-5d08390ec6d53b4a8a9071dc6fbc5e1d-None"
+      int_value: 250
+    }
+    widgets {
+      id: "$$ID-f0acde5a25553cab261301d16f8d508b-None"
+      int_value: 45
+    }
+    widgets {
+      id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+      int_value: 200
+    }
+    widgets {
+      id: "$$ID-8560bb6b53c6ba328a2e6a8a3de4f80a-None"
+      double_value: 6.5
+    }
+    widgets {
+      id: "$$ID-abbf634fb39497f2671312bebb86f4cd-None"
+      double_value: 0.5
+    }
+    widgets {
+      id: "$$ID-40c0fc08be1c7d7a30e902eb49f6c0bd-None"
+      double_value: 1.2
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 15:45:00.563 Beginning script thread
+2026-05-19 15:45:00.564 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "English"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 3
+}
+widgets {
+  id: "$$ID-5d08390ec6d53b4a8a9071dc6fbc5e1d-None"
+  int_value: 250
+}
+widgets {
+  id: "$$ID-f0acde5a25553cab261301d16f8d508b-None"
+  int_value: 45
+}
+widgets {
+  id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+  int_value: 200
+}
+widgets {
+  id: "$$ID-8560bb6b53c6ba328a2e6a8a3de4f80a-None"
+  double_value: 6.5
+}
+widgets {
+  id: "$$ID-abbf634fb39497f2671312bebb86f4cd-None"
+  double_value: 0.5
+}
+widgets {
+  id: "$$ID-40c0fc08be1c7d7a30e902eb49f6c0bd-None"
+  double_value: 1.2
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 15:45:00.564 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:45:00.565 Sessions still active: dict_keys([])
+2026-05-19 15:45:00.565 Files: 0; Sessions with files: 0
+2026-05-19 15:45:01.323 Removing orphaned files...
+2026-05-19 15:45:03.151 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "English"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 4
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 15:45:03.154 Beginning script thread
+2026-05-19 15:45:03.154 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "English"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 4
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 15:45:03.155 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:45:03.155 Sessions still active: dict_keys([])
+2026-05-19 15:45:03.155 Files: 0; Sessions with files: 0
+2026-05-19 15:45:03.380 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-05-19 15:45:03.985 Adding media file 5079ce15a3e46f22cab38f5f9cd4ecb5514a0950d17ceb32fb5be48f
+2026-05-19 15:45:03.992 Removing orphaned files...
+2026-05-19 15:45:04.298 MediaFileHandler: GET 5079ce15a3e46f22cab38f5f9cd4ecb5514a0950d17ceb32fb5be48f.png
+2026-05-19 15:45:04.298 MediaFileHandler: Sending image/png file 5079ce15a3e46f22cab38f5f9cd4ecb5514a0950d17ceb32fb5be48f.png
+2026-05-19 15:45:07.509 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "English"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 5
+    }
+    widgets {
+      id: "$$ID-c596a360858699aac6e9a9d3ce1951f8-None"
+      double_array_value {
+        data: 6.5
+      }
+    }
+    widgets {
+      id: "$$ID-5323d502c07bc8ce0bb1ad29a908122c-None"
+      int_value: 180
+    }
+    widgets {
+      id: "$$ID-fa7efe057d72f4c1b687c2e05aa76f48-None"
+      int_value: 35
+    }
+    widgets {
+      id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+      int_value: 200
+    }
+    widgets {
+      id: "$$ID-57aa6c1fd6cdb2436041db677fd8e8b7-None"
+      string_array_value {
+        data: "Banana"
+        data: "Mango"
+        data: "Apple"
+        data: "Orange"
+        data: "Grapes"
+      }
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 15:45:07.518 Beginning script thread
+2026-05-19 15:45:07.519 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "English"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 5
+}
+widgets {
+  id: "$$ID-c596a360858699aac6e9a9d3ce1951f8-None"
+  double_array_value {
+    data: 6.5
+  }
+}
+widgets {
+  id: "$$ID-5323d502c07bc8ce0bb1ad29a908122c-None"
+  int_value: 180
+}
+widgets {
+  id: "$$ID-fa7efe057d72f4c1b687c2e05aa76f48-None"
+  int_value: 35
+}
+widgets {
+  id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+  int_value: 200
+}
+widgets {
+  id: "$$ID-57aa6c1fd6cdb2436041db677fd8e8b7-None"
+  string_array_value {
+    data: "Banana"
+    data: "Mango"
+    data: "Apple"
+    data: "Orange"
+    data: "Grapes"
+  }
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 15:45:07.520 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:45:07.520 Sessions still active: dict_keys([])
+2026-05-19 15:45:07.520 Files: 1; Sessions with files: 0
+2026-05-19 15:45:07.787 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-05-19 15:45:08.459 Adding media file acb740ff31c56d33cfb24eebdb87e326ba569b8465bed72d3db555bc
+2026-05-19 15:45:08.473 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "English"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 6
+    }
+    widgets {
+      id: "$$ID-c596a360858699aac6e9a9d3ce1951f8-None"
+      double_array_value {
+        data: 6.5
+      }
+    }
+    widgets {
+      id: "$$ID-5323d502c07bc8ce0bb1ad29a908122c-None"
+      int_value: 180
+    }
+    widgets {
+      id: "$$ID-fa7efe057d72f4c1b687c2e05aa76f48-None"
+      int_value: 35
+    }
+    widgets {
+      id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+      int_value: 200
+    }
+    widgets {
+      id: "$$ID-57aa6c1fd6cdb2436041db677fd8e8b7-None"
+      string_array_value {
+        data: "Banana"
+        data: "Mango"
+        data: "Apple"
+        data: "Orange"
+        data: "Grapes"
+      }
+    }
+    widgets {
+      id: "$$ID-51eb0040d1e32b67fa0c30cfef886a7b-None"
+      bool_value: false
+    }
+    widgets {
+      id: "$$ID-65366a36ecd0d53005c148891c28b111-None"
+      string_array_value {
+        data: "Potato"
+        data: "Tomato"
+        data: "Onion"
+        data: "Garlic"
+        data: "Brinjal"
+      }
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 15:45:08.476 Removing orphaned files...
+2026-05-19 15:45:08.480 Deleting File: 5079ce15a3e46f22cab38f5f9cd4ecb5514a0950d17ceb32fb5be48f
+2026-05-19 15:45:08.893 Beginning script thread
+2026-05-19 15:45:08.893 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "English"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 6
+}
+widgets {
+  id: "$$ID-c596a360858699aac6e9a9d3ce1951f8-None"
+  double_array_value {
+    data: 6.5
+  }
+}
+widgets {
+  id: "$$ID-5323d502c07bc8ce0bb1ad29a908122c-None"
+  int_value: 180
+}
+widgets {
+  id: "$$ID-fa7efe057d72f4c1b687c2e05aa76f48-None"
+  int_value: 35
+}
+widgets {
+  id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+  int_value: 200
+}
+widgets {
+  id: "$$ID-57aa6c1fd6cdb2436041db677fd8e8b7-None"
+  string_array_value {
+    data: "Banana"
+    data: "Mango"
+    data: "Apple"
+    data: "Orange"
+    data: "Grapes"
+  }
+}
+widgets {
+  id: "$$ID-51eb0040d1e32b67fa0c30cfef886a7b-None"
+  bool_value: false
+}
+widgets {
+  id: "$$ID-65366a36ecd0d53005c148891c28b111-None"
+  string_array_value {
+    data: "Potato"
+    data: "Tomato"
+    data: "Onion"
+    data: "Garlic"
+    data: "Brinjal"
+  }
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 15:45:08.894 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:45:08.897 Sessions still active: dict_keys([])
+2026-05-19 15:45:08.897 Files: 1; Sessions with files: 0
+2026-05-19 15:45:08.898 Ignoring event from non-current ScriptRunner: ScriptRunnerEvent.ENQUEUE_FORWARD_MSG
+2026-05-19 15:45:08.901 Ignoring event from non-current ScriptRunner: ScriptRunnerEvent.SCRIPT_STOPPED_WITH_SUCCESS
+2026-05-19 15:45:08.901 Ignoring event from non-current ScriptRunner: ScriptRunnerEvent.SHUTDOWN
+2026-05-19 15:45:08.925 Removing orphaned files...
+2026-05-19 15:45:08.925 Deleting File: acb740ff31c56d33cfb24eebdb87e326ba569b8465bed72d3db555bc
+2026-05-19 15:45:09.316 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "English"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 7
+    }
+    widgets {
+      id: "$$ID-c596a360858699aac6e9a9d3ce1951f8-None"
+      double_array_value {
+        data: 6.5
+      }
+    }
+    widgets {
+      id: "$$ID-5323d502c07bc8ce0bb1ad29a908122c-None"
+      int_value: 180
+    }
+    widgets {
+      id: "$$ID-fa7efe057d72f4c1b687c2e05aa76f48-None"
+      int_value: 35
+    }
+    widgets {
+      id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+      int_value: 200
+    }
+    widgets {
+      id: "$$ID-f28a47ddfc7a2bb1a89bffd5a3fe11e0-None"
+      string_value: "Rice"
+    }
+    widgets {
+      id: "$$ID-662d7ffb575c98d29b69f64a6811e553-None"
+      double_value: 1
+    }
+    widgets {
+      id: "$$ID-092c1ba7b4f0d0af29129a668d2d3ebd-None"
+      double_array_value {
+        data: 75
+      }
+    }
+    widgets {
+      id: "$$ID-2ac0b005f76d582fa8de4138ab284927-None"
+      string_value: "kharif"
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 15:45:09.331 Beginning script thread
+2026-05-19 15:45:09.332 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "English"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 7
+}
+widgets {
+  id: "$$ID-c596a360858699aac6e9a9d3ce1951f8-None"
+  double_array_value {
+    data: 6.5
+  }
+}
+widgets {
+  id: "$$ID-5323d502c07bc8ce0bb1ad29a908122c-None"
+  int_value: 180
+}
+widgets {
+  id: "$$ID-fa7efe057d72f4c1b687c2e05aa76f48-None"
+  int_value: 35
+}
+widgets {
+  id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+  int_value: 200
+}
+widgets {
+  id: "$$ID-f28a47ddfc7a2bb1a89bffd5a3fe11e0-None"
+  string_value: "Rice"
+}
+widgets {
+  id: "$$ID-662d7ffb575c98d29b69f64a6811e553-None"
+  double_value: 1
+}
+widgets {
+  id: "$$ID-092c1ba7b4f0d0af29129a668d2d3ebd-None"
+  double_array_value {
+    data: 75
+  }
+}
+widgets {
+  id: "$$ID-2ac0b005f76d582fa8de4138ab284927-None"
+  string_value: "kharif"
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 15:45:09.332 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:45:09.333 Sessions still active: dict_keys([])
+2026-05-19 15:45:09.333 Files: 0; Sessions with files: 0
+2026-05-19 15:45:09.643 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-05-19 15:45:10.135 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "English"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 8
+    }
+    widgets {
+      id: "$$ID-c596a360858699aac6e9a9d3ce1951f8-None"
+      double_array_value {
+        data: 6.5
+      }
+    }
+    widgets {
+      id: "$$ID-5323d502c07bc8ce0bb1ad29a908122c-None"
+      int_value: 180
+    }
+    widgets {
+      id: "$$ID-fa7efe057d72f4c1b687c2e05aa76f48-None"
+      int_value: 35
+    }
+    widgets {
+      id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+      int_value: 200
+    }
+    widgets {
+      id: "$$ID-f28a47ddfc7a2bb1a89bffd5a3fe11e0-None"
+      string_value: "Rice"
+    }
+    widgets {
+      id: "$$ID-662d7ffb575c98d29b69f64a6811e553-None"
+      double_value: 1
+    }
+    widgets {
+      id: "$$ID-092c1ba7b4f0d0af29129a668d2d3ebd-None"
+      double_array_value {
+        data: 75
+      }
+    }
+    widgets {
+      id: "$$ID-2ac0b005f76d582fa8de4138ab284927-None"
+      string_value: "kharif"
+    }
+    widgets {
+      id: "$$ID-52fabeebefbb1bec7c17e779f84e81e9-None"
+      string_value: "spring"
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 15:45:10.137 Beginning script thread
+2026-05-19 15:45:10.138 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "English"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 8
+}
+widgets {
+  id: "$$ID-c596a360858699aac6e9a9d3ce1951f8-None"
+  double_array_value {
+    data: 6.5
+  }
+}
+widgets {
+  id: "$$ID-5323d502c07bc8ce0bb1ad29a908122c-None"
+  int_value: 180
+}
+widgets {
+  id: "$$ID-fa7efe057d72f4c1b687c2e05aa76f48-None"
+  int_value: 35
+}
+widgets {
+  id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+  int_value: 200
+}
+widgets {
+  id: "$$ID-f28a47ddfc7a2bb1a89bffd5a3fe11e0-None"
+  string_value: "Rice"
+}
+widgets {
+  id: "$$ID-662d7ffb575c98d29b69f64a6811e553-None"
+  double_value: 1
+}
+widgets {
+  id: "$$ID-092c1ba7b4f0d0af29129a668d2d3ebd-None"
+  double_array_value {
+    data: 75
+  }
+}
+widgets {
+  id: "$$ID-2ac0b005f76d582fa8de4138ab284927-None"
+  string_value: "kharif"
+}
+widgets {
+  id: "$$ID-52fabeebefbb1bec7c17e779f84e81e9-None"
+  string_value: "spring"
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 15:45:10.138 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:45:10.138 Sessions still active: dict_keys([])
+2026-05-19 15:45:10.139 Files: 0; Sessions with files: 0
+2026-05-19 15:45:10.198 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-05-19 15:45:10.227 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-05-19 15:45:10.241 Removing orphaned files...
+2026-05-19 15:45:10.703 Adding media file b9e807aa6826bdb742c045d0206ddc1ba1cc25791cd42c901b9629de
+2026-05-19 15:45:10.708 Ignoring event from non-current ScriptRunner: ScriptRunnerEvent.ENQUEUE_FORWARD_MSG
+2026-05-19 15:45:10.709 Ignoring event from non-current ScriptRunner: ScriptRunnerEvent.SCRIPT_STOPPED_WITH_SUCCESS
+2026-05-19 15:45:10.710 Removing orphaned files...
+2026-05-19 15:45:11.061 Ignoring event from non-current ScriptRunner: ScriptRunnerEvent.SHUTDOWN
+2026-05-19 15:45:12.617 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "English"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 9
+    }
+    widgets {
+      id: "$$ID-9dc8cdd4fe8f0259b32d2cc6fd43c1af-None"
+      string_value: "general"
+    }
+    widgets {
+      id: "$$ID-2c3360563ea15d64b8346f046fbf9803-None"
+      string_value: "Humid"
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 15:45:12.628 Beginning script thread
+2026-05-19 15:45:12.630 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "English"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 9
+}
+widgets {
+  id: "$$ID-9dc8cdd4fe8f0259b32d2cc6fd43c1af-None"
+  string_value: "general"
+}
+widgets {
+  id: "$$ID-2c3360563ea15d64b8346f046fbf9803-None"
+  string_value: "Humid"
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 15:45:12.701 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:45:12.702 Sessions still active: dict_keys([])
+2026-05-19 15:45:12.702 Files: 1; Sessions with files: 0
+2026-05-19 15:45:12.866 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-05-19 15:45:13.605 Adding media file e086632b5314c483e3ec04eca55df2a6a0ad000fad854c79c1885f38
+2026-05-19 15:45:13.676 MediaFileHandler: GET e086632b5314c483e3ec04eca55df2a6a0ad000fad854c79c1885f38.png
+2026-05-19 15:45:13.676 MediaFileHandler: Sending image/png file e086632b5314c483e3ec04eca55df2a6a0ad000fad854c79c1885f38.png
+2026-05-19 15:45:13.677 MediaFileHandler: GET e086632b5314c483e3ec04eca55df2a6a0ad000fad854c79c1885f38.png
+2026-05-19 15:45:13.677 MediaFileHandler: Sending image/png file e086632b5314c483e3ec04eca55df2a6a0ad000fad854c79c1885f38.png
+2026-05-19 15:45:14.291 Adding media file 6b27c5a335fb1167777351fdf9b0e96c6e3be4c19b36d0322a911d49
+2026-05-19 15:45:14.358 MediaFileHandler: GET 6b27c5a335fb1167777351fdf9b0e96c6e3be4c19b36d0322a911d49.png
+2026-05-19 15:45:14.359 MediaFileHandler: Sending image/png file 6b27c5a335fb1167777351fdf9b0e96c6e3be4c19b36d0322a911d49.png
+2026-05-19 15:45:14.361 MediaFileHandler: GET 6b27c5a335fb1167777351fdf9b0e96c6e3be4c19b36d0322a911d49.png
+2026-05-19 15:45:14.422 MediaFileHandler: Sending image/png file 6b27c5a335fb1167777351fdf9b0e96c6e3be4c19b36d0322a911d49.png
+2026-05-19 15:45:15.243 Adding media file c34a59910ff5bd80be0f15786888749348eefa8f2434945d28e8aa04
+2026-05-19 15:45:15.278 MediaFileHandler: GET c34a59910ff5bd80be0f15786888749348eefa8f2434945d28e8aa04.png
+2026-05-19 15:45:15.278 MediaFileHandler: Sending image/png file c34a59910ff5bd80be0f15786888749348eefa8f2434945d28e8aa04.png
+2026-05-19 15:45:15.279 MediaFileHandler: GET c34a59910ff5bd80be0f15786888749348eefa8f2434945d28e8aa04.png
+2026-05-19 15:45:15.279 MediaFileHandler: Sending image/png file c34a59910ff5bd80be0f15786888749348eefa8f2434945d28e8aa04.png
+2026-05-19 15:45:15.295 Removing orphaned files...
+2026-05-19 15:45:15.295 Deleting File: b9e807aa6826bdb742c045d0206ddc1ba1cc25791cd42c901b9629de
+2026-05-19 15:46:00.740 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "English"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 7
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 15:46:00.745 Beginning script thread
+2026-05-19 15:46:00.746 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "English"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 7
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 15:46:00.746 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:46:00.746 Sessions still active: dict_keys([])
+2026-05-19 15:46:00.746 Files: 3; Sessions with files: 0
+2026-05-19 15:46:01.081 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-05-19 15:46:01.643 Adding media file b9e807aa6826bdb742c045d0206ddc1ba1cc25791cd42c901b9629de
+2026-05-19 15:46:01.719 MediaFileHandler: GET b9e807aa6826bdb742c045d0206ddc1ba1cc25791cd42c901b9629de.png
+2026-05-19 15:46:01.719 MediaFileHandler: Sending image/png file b9e807aa6826bdb742c045d0206ddc1ba1cc25791cd42c901b9629de.png
+2026-05-19 15:46:01.719 MediaFileHandler: GET b9e807aa6826bdb742c045d0206ddc1ba1cc25791cd42c901b9629de.png
+2026-05-19 15:46:01.719 MediaFileHandler: Sending image/png file b9e807aa6826bdb742c045d0206ddc1ba1cc25791cd42c901b9629de.png
+2026-05-19 15:46:02.131 Adding media file 6b494749f08ee1956f6465e21c6bdb6768cfb39718a96348b31f0ddf
+2026-05-19 15:46:02.197 MediaFileHandler: GET 6b494749f08ee1956f6465e21c6bdb6768cfb39718a96348b31f0ddf.png
+2026-05-19 15:46:02.198 MediaFileHandler: Sending image/png file 6b494749f08ee1956f6465e21c6bdb6768cfb39718a96348b31f0ddf.png
+2026-05-19 15:46:02.199 MediaFileHandler: GET 6b494749f08ee1956f6465e21c6bdb6768cfb39718a96348b31f0ddf.png
+2026-05-19 15:46:02.200 MediaFileHandler: Sending image/png file 6b494749f08ee1956f6465e21c6bdb6768cfb39718a96348b31f0ddf.png
+2026-05-19 15:46:02.665 Adding media file 09bf2084f93f80c4133c217bb8da12a89ce03a17a52a7d0bb51eb8eb
+2026-05-19 15:46:02.674 Removing orphaned files...
+2026-05-19 15:46:02.675 Deleting File: e086632b5314c483e3ec04eca55df2a6a0ad000fad854c79c1885f38
+2026-05-19 15:46:02.675 Deleting File: 6b27c5a335fb1167777351fdf9b0e96c6e3be4c19b36d0322a911d49
+2026-05-19 15:46:02.675 Deleting File: c34a59910ff5bd80be0f15786888749348eefa8f2434945d28e8aa04
+2026-05-19 15:46:03.053 MediaFileHandler: GET 09bf2084f93f80c4133c217bb8da12a89ce03a17a52a7d0bb51eb8eb.png
+2026-05-19 15:46:03.053 MediaFileHandler: Sending image/png file 09bf2084f93f80c4133c217bb8da12a89ce03a17a52a7d0bb51eb8eb.png
+2026-05-19 15:46:03.053 MediaFileHandler: GET 09bf2084f93f80c4133c217bb8da12a89ce03a17a52a7d0bb51eb8eb.png
+2026-05-19 15:46:03.053 MediaFileHandler: Sending image/png file 09bf2084f93f80c4133c217bb8da12a89ce03a17a52a7d0bb51eb8eb.png
+2026-05-19 15:46:06.563 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "English"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 5
+    }
+    widgets {
+      id: "$$ID-52fabeebefbb1bec7c17e779f84e81e9-None"
+      string_value: "spring"
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 15:46:06.566 Beginning script thread
+2026-05-19 15:46:06.566 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "English"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 5
+}
+widgets {
+  id: "$$ID-52fabeebefbb1bec7c17e779f84e81e9-None"
+  string_value: "spring"
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 15:46:06.566 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 15:46:06.567 Sessions still active: dict_keys([])
+2026-05-19 15:46:06.567 Files: 3; Sessions with files: 0
+2026-05-19 15:46:06.758 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-05-19 15:46:07.298 Adding media file acb740ff31c56d33cfb24eebdb87e326ba569b8465bed72d3db555bc
+2026-05-19 15:46:07.480 Removing orphaned files...
+2026-05-19 15:46:07.480 Deleting File: b9e807aa6826bdb742c045d0206ddc1ba1cc25791cd42c901b9629de
+2026-05-19 15:46:07.480 Deleting File: 6b494749f08ee1956f6465e21c6bdb6768cfb39718a96348b31f0ddf
+2026-05-19 15:46:07.480 Deleting File: 09bf2084f93f80c4133c217bb8da12a89ce03a17a52a7d0bb51eb8eb
+2026-05-19 16:09:07.791 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "English"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 0
+    }
+    widgets {
+      id: "$$ID-51eb0040d1e32b67fa0c30cfef886a7b-None"
+      bool_value: false
+    }
+    widgets {
+      id: "$$ID-c596a360858699aac6e9a9d3ce1951f8-None"
+      double_array_value {
+        data: 6.5
+      }
+    }
+    widgets {
+      id: "$$ID-5323d502c07bc8ce0bb1ad29a908122c-None"
+      int_value: 180
+    }
+    widgets {
+      id: "$$ID-fa7efe057d72f4c1b687c2e05aa76f48-None"
+      int_value: 35
+    }
+    widgets {
+      id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+      int_value: 200
+    }
+    widgets {
+      id: "$$ID-65366a36ecd0d53005c148891c28b111-None"
+      string_array_value {
+        data: "Potato"
+        data: "Tomato"
+        data: "Onion"
+        data: "Garlic"
+        data: "Brinjal"
+      }
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 16:09:07.792 Beginning script thread
+2026-05-19 16:09:07.792 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "English"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 0
+}
+widgets {
+  id: "$$ID-51eb0040d1e32b67fa0c30cfef886a7b-None"
+  bool_value: false
+}
+widgets {
+  id: "$$ID-c596a360858699aac6e9a9d3ce1951f8-None"
+  double_array_value {
+    data: 6.5
+  }
+}
+widgets {
+  id: "$$ID-5323d502c07bc8ce0bb1ad29a908122c-None"
+  int_value: 180
+}
+widgets {
+  id: "$$ID-fa7efe057d72f4c1b687c2e05aa76f48-None"
+  int_value: 35
+}
+widgets {
+  id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+  int_value: 200
+}
+widgets {
+  id: "$$ID-65366a36ecd0d53005c148891c28b111-None"
+  string_array_value {
+    data: "Potato"
+    data: "Tomato"
+    data: "Onion"
+    data: "Garlic"
+    data: "Brinjal"
+  }
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 16:09:07.793 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 16:09:07.793 Sessions still active: dict_keys([])
+2026-05-19 16:09:07.793 Files: 1; Sessions with files: 0
+2026-05-19 16:09:07.803 Removing orphaned files...
+2026-05-19 16:09:07.803 Deleting File: acb740ff31c56d33cfb24eebdb87e326ba569b8465bed72d3db555bc
+2026-05-19 16:09:14.494 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "\u0939\u093f\u0902\u0926\u0940"
+    }
+    widgets {
+      id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+      int_value: 0
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 16:09:14.498 Beginning script thread
+2026-05-19 16:09:14.498 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "\u0939\u093f\u0902\u0926\u0940"
+}
+widgets {
+  id: "$$ID-4d4a8583dd31036a3768be42fa536988-nav_radio"
+  int_value: 0
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 16:09:14.499 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 16:09:14.499 Sessions still active: dict_keys([])
+2026-05-19 16:09:14.499 Files: 0; Sessions with files: 0
+2026-05-19 16:09:14.507 Removing orphaned files...
+2026-05-19 16:09:24.653 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "\u0939\u093f\u0902\u0926\u0940"
+    }
+    widgets {
+      id: "$$ID-dc1d276ca555469cfebe92f4870b2821-nav_radio"
+      int_value: 4
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 16:09:24.654 Beginning script thread
+2026-05-19 16:09:24.654 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "\u0939\u093f\u0902\u0926\u0940"
+}
+widgets {
+  id: "$$ID-dc1d276ca555469cfebe92f4870b2821-nav_radio"
+  int_value: 4
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 16:09:24.655 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 16:09:24.655 Sessions still active: dict_keys([])
+2026-05-19 16:09:24.655 Files: 0; Sessions with files: 0
+2026-05-19 16:09:24.689 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-05-19 16:09:25.058 Adding media file 5079ce15a3e46f22cab38f5f9cd4ecb5514a0950d17ceb32fb5be48f
+2026-05-19 16:09:25.059 Removing orphaned files...
+2026-05-19 16:09:26.216 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "\u0939\u093f\u0902\u0926\u0940"
+    }
+    widgets {
+      id: "$$ID-dc1d276ca555469cfebe92f4870b2821-nav_radio"
+      int_value: 5
+    }
+    widgets {
+      id: "$$ID-c596a360858699aac6e9a9d3ce1951f8-None"
+      double_array_value {
+        data: 6.5
+      }
+    }
+    widgets {
+      id: "$$ID-5323d502c07bc8ce0bb1ad29a908122c-None"
+      int_value: 180
+    }
+    widgets {
+      id: "$$ID-fa7efe057d72f4c1b687c2e05aa76f48-None"
+      int_value: 35
+    }
+    widgets {
+      id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+      int_value: 200
+    }
+    widgets {
+      id: "$$ID-57aa6c1fd6cdb2436041db677fd8e8b7-None"
+      string_array_value {
+        data: "Banana"
+        data: "Mango"
+        data: "Apple"
+        data: "Orange"
+        data: "Grapes"
+      }
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 16:09:26.217 Beginning script thread
+2026-05-19 16:09:26.217 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "\u0939\u093f\u0902\u0926\u0940"
+}
+widgets {
+  id: "$$ID-dc1d276ca555469cfebe92f4870b2821-nav_radio"
+  int_value: 5
+}
+widgets {
+  id: "$$ID-c596a360858699aac6e9a9d3ce1951f8-None"
+  double_array_value {
+    data: 6.5
+  }
+}
+widgets {
+  id: "$$ID-5323d502c07bc8ce0bb1ad29a908122c-None"
+  int_value: 180
+}
+widgets {
+  id: "$$ID-fa7efe057d72f4c1b687c2e05aa76f48-None"
+  int_value: 35
+}
+widgets {
+  id: "$$ID-1500d706a1c0367c70b3b577633a87e4-None"
+  int_value: 200
+}
+widgets {
+  id: "$$ID-57aa6c1fd6cdb2436041db677fd8e8b7-None"
+  string_array_value {
+    data: "Banana"
+    data: "Mango"
+    data: "Apple"
+    data: "Orange"
+    data: "Grapes"
+  }
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 16:09:26.218 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 16:09:26.218 Sessions still active: dict_keys([])
+2026-05-19 16:09:26.218 Files: 1; Sessions with files: 0
+2026-05-19 16:09:26.268 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-05-19 16:09:26.667 Adding media file acb740ff31c56d33cfb24eebdb87e326ba569b8465bed72d3db555bc
+2026-05-19 16:09:26.760 Removing orphaned files...
+2026-05-19 16:09:26.760 Deleting File: 5079ce15a3e46f22cab38f5f9cd4ecb5514a0950d17ceb32fb5be48f
+2026-05-19 16:12:19.414 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "\u0939\u093f\u0902\u0926\u0940"
+    }
+    widgets {
+      id: "$$ID-dc1d276ca555469cfebe92f4870b2821-nav_radio"
+      int_value: 3
+    }
+    widgets {
+      id: "$$ID-51eb0040d1e32b67fa0c30cfef886a7b-None"
+      bool_value: false
+    }
+    widgets {
+      id: "$$ID-7e6dfc0a0fc17639d3aab012c306f47d-None"
+      double_array_value {
+        data: 6.5
+      }
+    }
+    widgets {
+      id: "$$ID-7fcfd33d848e8265d4b43e807285ce18-None"
+      int_value: 180
+    }
+    widgets {
+      id: "$$ID-c11ac8df1ef27bf810a46470efd05948-None"
+      int_value: 35
+    }
+    widgets {
+      id: "$$ID-dc4edeec4e82e4959be89daede3782e6-None"
+      int_value: 200
+    }
+    widgets {
+      id: "$$ID-fd7e554650d6790cc5e9fc33b940d2d1-None"
+      string_array_value {
+        data: "Potato"
+        data: "Tomato"
+        data: "Onion"
+        data: "Garlic"
+        data: "Brinjal"
+      }
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 16:12:19.416 Beginning script thread
+2026-05-19 16:12:19.416 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "\u0939\u093f\u0902\u0926\u0940"
+}
+widgets {
+  id: "$$ID-dc1d276ca555469cfebe92f4870b2821-nav_radio"
+  int_value: 3
+}
+widgets {
+  id: "$$ID-51eb0040d1e32b67fa0c30cfef886a7b-None"
+  bool_value: false
+}
+widgets {
+  id: "$$ID-7e6dfc0a0fc17639d3aab012c306f47d-None"
+  double_array_value {
+    data: 6.5
+  }
+}
+widgets {
+  id: "$$ID-7fcfd33d848e8265d4b43e807285ce18-None"
+  int_value: 180
+}
+widgets {
+  id: "$$ID-c11ac8df1ef27bf810a46470efd05948-None"
+  int_value: 35
+}
+widgets {
+  id: "$$ID-dc4edeec4e82e4959be89daede3782e6-None"
+  int_value: 200
+}
+widgets {
+  id: "$$ID-fd7e554650d6790cc5e9fc33b940d2d1-None"
+  string_array_value {
+    data: "Potato"
+    data: "Tomato"
+    data: "Onion"
+    data: "Garlic"
+    data: "Brinjal"
+  }
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 16:12:19.416 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 16:12:19.417 Sessions still active: dict_keys([])
+2026-05-19 16:12:19.417 Files: 1; Sessions with files: 0
+2026-05-19 16:12:19.595 Removing orphaned files...
+2026-05-19 16:12:19.596 Deleting File: acb740ff31c56d33cfb24eebdb87e326ba569b8465bed72d3db555bc
+2026-05-19 16:12:20.469 Received the following back message:
+rerun_script {
+  widget_states {
+    widgets {
+      id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+      string_value: "\u0939\u093f\u0902\u0926\u0940"
+    }
+    widgets {
+      id: "$$ID-dc1d276ca555469cfebe92f4870b2821-nav_radio"
+      int_value: 4
+    }
+  }
+  page_script_hash: "095086c64eb34143584f3ce07601d1df"
+  context_info {
+    timezone: "Asia/Calcutta"
+    timezone_offset: -330
+    locale: "en-US"
+    url: "http://localhost:8503/"
+    is_embedded: false
+    color_scheme: "dark"
+  }
+}
+
+2026-05-19 16:12:20.471 Beginning script thread
+2026-05-19 16:12:20.471 Running script RerunData(widget_states=widgets {
+  id: "$$ID-76591290c0001980fc1e1dd51aef23ec-lang_selector"
+  string_value: "\u0939\u093f\u0902\u0926\u0940"
+}
+widgets {
+  id: "$$ID-dc1d276ca555469cfebe92f4870b2821-nav_radio"
+  int_value: 4
+}
+, page_script_hash='095086c64eb34143584f3ce07601d1df', context_info=timezone: "Asia/Calcutta"
+timezone_offset: -330
+locale: "en-US"
+url: "http://localhost:8503/"
+is_embedded: false
+color_scheme: "dark"
+)
+2026-05-19 16:12:20.472 Disconnecting files for session with ID 9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc
+2026-05-19 16:12:20.472 Sessions still active: dict_keys([])
+2026-05-19 16:12:20.472 Files: 0; Sessions with files: 0
+2026-05-19 16:12:20.525 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-05-19 16:12:20.879 Adding media file 5079ce15a3e46f22cab38f5f9cd4ecb5514a0950d17ceb32fb5be48f
+2026-05-19 16:12:20.880 Removing orphaned files...
+2026-05-19 16:15:18.477 Shutting down (id=ab2b9738-804b-4326-a2ef-944066c5f65c)
+2026-05-19 16:15:18.477 Disconnecting files for session with ID ab2b9738-804b-4326-a2ef-944066c5f65c
+2026-05-19 16:15:18.477 Sessions still active: dict_keys(['9ac49c2e-2b89-4336-8a61-4ef9ebdc4bcc'])
+2026-05-19 16:15:18.477 Files: 1; Sessions with files: 1
+2026-05-19 16:15:18.478 Removing orphaned files...
+2026-05-19 16:15:18.478 Runtime state: RuntimeState.ONE_OR_MORE_SESSIONS_CONNECTED -> RuntimeState.NO_SESSIONS_CONNECTED
